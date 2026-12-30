@@ -1,0 +1,95 @@
+import 'package:bottom_navy_bar/bottom_navy_bar.dart';
+import 'package:flutter/material.dart';
+import 'package:mommy_app/babysitters/pending_babysitters_screen.dart';
+import 'package:mommy_app/feedbacks/admin_feedbacks_screen.dart';
+import 'package:mommy_app/profile/profile_screen.dart';
+import 'package:mommy_app/ui/home/manage_accounts_screen.dart';
+
+class AdminMainBottomNav extends StatefulWidget {
+  const AdminMainBottomNav({Key? key}) : super(key: key);
+
+  @override
+  _AdminMainBottomNavState createState() => _AdminMainBottomNavState();
+}
+
+class _AdminMainBottomNavState extends State<AdminMainBottomNav> {
+  int _currentIndex = 0;
+  PageController? _pageController;
+
+  @override
+  void initState() {
+    super.initState();
+    _pageController = PageController();
+  }
+
+  @override
+  void dispose() {
+    _pageController!.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: SizedBox.expand(
+        child: PageView(
+             controller: _pageController,
+             onPageChanged: (index) {
+               setState(() => _currentIndex = index);
+             },
+             children: <Widget>[
+               PendingBabySittersScreen(),
+               ManageAccountsScreen(),
+               AdminFeedbacksScreen(),
+               ProfileScreen(),
+             ]),
+      ),
+      bottomNavigationBar: BottomNavyBar(
+        showElevation: true,
+        containerHeight: 65,
+        mainAxisAlignment: MainAxisAlignment.spaceAround,
+        selectedIndex: _currentIndex,
+        onItemSelected: (index) {
+           setState(() => _currentIndex = index);
+           _pageController!.jumpToPage(index);
+         },
+        items: <BottomNavyBarItem>[
+           BottomNavyBarItem(
+             inactiveColor: Colors.grey,
+             activeColor: Theme.of(context).primaryColor,
+               title: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text('Pending Babysitters'),
+                ),
+               icon: Icon(Icons.home_rounded),
+             ),
+            BottomNavyBarItem(
+               inactiveColor: Colors.grey,
+               activeColor: Theme.of(context).primaryColor,
+               title: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text('Manage Accounts'),
+                ),
+               icon: Icon(Icons.manage_accounts),
+             ),
+            BottomNavyBarItem(
+               inactiveColor: Colors.grey,
+               activeColor: Theme.of(context).primaryColor,
+               title: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text('Pending Feedback'),
+                ),
+               icon: Icon(Icons.edit_note_rounded),
+             ),
+            BottomNavyBarItem(
+               inactiveColor: Colors.grey,
+               activeColor: Theme.of(context).primaryColor,
+               title: Text('Profile'),
+               icon: Icon(Icons.person_rounded),
+             ),
+          ],
+       ),
+    );
+  }
+}
+
