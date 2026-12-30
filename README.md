@@ -14,23 +14,23 @@ Bachelor's graduation project, Computer Science, University of Tabuk (2022–202
 
 ## App screens
 
-These are the interface designs from the project report.
+Screens from the final version of the app. Addresses are blurred.
 
-| Welcome | Create account | Parent home |
+| Splash | Onboarding | Sign in |
 |---|---|---|
-| <img src="screenshots/01-welcome.png" width="230"> | <img src="screenshots/02-create-account.png" width="230"> | <img src="screenshots/03-parent-home.png" width="230"> |
+| <img src="screenshots/01-splash.jpg" width="230"> | <img src="screenshots/02-onboarding.jpg" width="230"> | <img src="screenshots/03-sign-in.jpg" width="230"> |
 
-| Browse babysitters | Babysitter CV | Make a request |
+| Sign up | Babysitters | Feedback |
 |---|---|---|
-| <img src="screenshots/04-browse-babysitters.png" width="230"> | <img src="screenshots/05-babysitter-cv.png" width="230"> | <img src="screenshots/06-make-request.png" width="230"> |
+| <img src="screenshots/04-sign-up.jpg" width="230"> | <img src="screenshots/05-babysitters.jpg" width="230"> | <img src="screenshots/09-feedback.jpg" width="230"> |
 
-| Edit plan | Parent profile | Complete profile |
+| Care plans | Edit a plan | Add a request |
 |---|---|---|
-| <img src="screenshots/07-edit-plan.png" width="230"> | <img src="screenshots/08-parent-profile.png" width="230"> | <img src="screenshots/09-complete-profile.png" width="230"> |
+| <img src="screenshots/06-plans.jpg" width="230"> | <img src="screenshots/07-add-plan.jpg" width="230"> | <img src="screenshots/08-add-request.jpg" width="230"> |
 
-| Babysitter login | Babysitter home | Babysitter requests |
-|---|---|---|
-| <img src="screenshots/10-babysitter-login.png" width="230"> | <img src="screenshots/12-babysitter-home.png" width="230"> | <img src="screenshots/13-babysitter-requests.png" width="230"> |
+| Set up an interview |
+|---|
+| <img src="screenshots/10-make-interview.jpg" width="230"> |
 
 ## Tech
 
